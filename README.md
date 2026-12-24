@@ -4,6 +4,12 @@
 
 <p align="center"><strong>A project concept for asking questions about a software repository and receiving answers grounded in its files.</strong></p>
 
+## Live preview
+
+![Live screenshot of Codebase Knowledge AI](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/codebase-knowledge-ai/)
+
 ## Intended workflow
 
 ```mermaid
