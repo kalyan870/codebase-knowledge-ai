@@ -4,6 +4,16 @@
 
 <p align="center"><strong>A project concept for asking questions about a software repository and receiving answers grounded in its files.</strong></p>
 
+## Preview locally
+
+This repository is a dependency-free static HTML concept. From the repository root, start Python's built-in web server:
+
+```bash
+python -m http.server 8000
+```
+
+Open <http://localhost:8000/>. The screenshots and architecture notes show the concept scope; planned flows are not connected backend features.
+
 ## Live preview
 
 ![Live screenshot of Codebase Knowledge AI](docs/screenshots/live-preview.png)
