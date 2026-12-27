@@ -1,5 +1,13 @@
 # Codebase Knowledge AI
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://kalyan870.github.io/codebase-knowledge-ai/)
+
+🌐 **Live App:** [https://kalyan870.github.io/codebase-knowledge-ai/](https://kalyan870.github.io/codebase-knowledge-ai/)
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fcodebase-knowledge-ai-181717?style=flat-square&logo=github)](https://github.com/kalyan870/codebase-knowledge-ai) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/codebase-knowledge-ai) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/codebase-knowledge-ai/)
 
 <p align="center"><strong>A project concept for asking questions about a software repository and receiving answers grounded in its files.</strong></p>
